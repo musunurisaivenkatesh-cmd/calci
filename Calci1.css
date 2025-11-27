@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image: url("../Calculator/Calculator.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center; 
+}
+
+
+
+.header {
+  background-color: hsl(191, 94%, 47%);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.Section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.calculator {
+  background-color: rgb(170, 185, 81);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 300px;
+}
+
+.calculator input, 
+.calculator select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #d607e4;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+button {
+  background-color: #ab2d2d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #5bbe4e;
+}
+
+#result {
+  font-weight: bold;
+  margin-top: 15px;
+  color: #000;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.footer {
+  background-color: #811dc8;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
